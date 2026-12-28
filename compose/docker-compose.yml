@@ -70,7 +70,7 @@ services:
 
   haproxy:
     <<: *proxy
-    image: haproxy:3.4.7@sha256:f6d2ee87b47192d9cc8c22e88fef405122ff339859644883edc2a7d1827f87b3
+    image: haproxy:3.5.1@sha256:8d60bbe05933ed78b6608369fdb425d5344a486b2ecdda10bf407cf67b80c65a
     volumes:
       - certs:/certs:ro
       - ./proxies/haproxy/${PROXY_PROFILE:-default}/haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro
