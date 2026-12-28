@@ -63,7 +63,7 @@ services:
 
   apache:
     <<: *proxy
-    image: httpd:2.4.71@sha256:32e9403360ab2f1047523e72f256527fb9aee68b342abf6ad03f0d629157f3d9
+    image: httpd:2.4.72@sha256:1d8c9f08f254f0c26dd44956602919754ee47cc82290f6ab57ea8b89ee9490fc
     volumes:
       - certs:/certs:ro
       - ./proxies/apache/${PROXY_PROFILE:-default}/httpd.conf:/usr/local/apache2/conf/httpd.conf:ro
